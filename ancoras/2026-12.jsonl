@@ -3,3 +3,4 @@
 {"seq":7,"cabeca":"e4da9a5eceb107792f513e5f89431e0b4373daebba85693973649ef780019776","hora":"2026-12-06T21:57:59.000Z","autoridade":"DigiCert SHA256 RSA4096 Timestamp Responder 2026 1"}
 {"seq":9,"cabeca":"47fd1243818b6aed5e7790237ae77cfc713dbe96b8d065a9413fa143b9e1d6ca","hora":"2026-12-07T03:51:52.000Z","autoridade":"DigiCert SHA256 RSA4096 Timestamp Responder 2026 1"}
 {"seq":13,"cabeca":"f25a434d3626c5609f91134beb1c6875e3ceb0cce2d398b9662088ad4786e14b","hora":"2026-12-07T22:06:53.000Z","autoridade":"DigiCert SHA256 RSA4096 Timestamp Responder 2026 1"}
+{"seq":17,"cabeca":"61d789f9f4d816fc45041dcd09a59d3203f90e8a6e23257097be889710f47d08","hora":"2026-12-10T22:56:54.000Z","autoridade":"DigiCert SHA256 RSA4096 Timestamp Responder 2026 1"}
